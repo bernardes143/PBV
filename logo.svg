@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#d1d5db"/>
+      <stop offset="50%" stop-color="#9ca3af"/>
+      <stop offset="100%" stop-color="#6b7280"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="t"/>
+      <feColorMatrix type="saturate" values="0" result="g"/>
+      <feBlend in="SourceGraphic" in2="g" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="#111827"/>
+  <g transform="translate(40,40)">
+    <rect x="0" y="0" width="220" height="220" rx="18" fill="url(#g)"/>
+    <text x="110" y="110" font-family="Segoe UI, Roboto, Arial" font-weight="700" font-size="84" fill="#071025" text-anchor="middle" alignment-baseline="middle" fill-opacity="0.98">PBV</text>
+    <text x="110" y="160" font-family="Segoe UI, Roboto, Arial" font-weight="600" font-size="14" fill="#071025" text-anchor="middle">Métallerie • Ferronnerie</text>
+  </g>
+</svg>
